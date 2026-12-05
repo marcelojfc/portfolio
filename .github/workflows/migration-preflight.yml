@@ -14,7 +14,7 @@ jobs:
         working-directory: apps/marcelus-ai-lab
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: apps/marcelus-ai-lab/.nvmrc
           cache: npm
