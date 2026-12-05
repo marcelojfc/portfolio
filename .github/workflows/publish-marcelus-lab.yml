@@ -137,4 +137,4 @@ jobs:
           path: apps/marcelus-ai-lab/out
       - name: Deploy verified public website
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
