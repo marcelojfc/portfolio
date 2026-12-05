@@ -3,7 +3,7 @@
 from playwright.sync_api import sync_playwright
 
 BASE = "http://127.0.0.1:8765/portfolio"
-ROUTES = ["/", "/it/", "/es/", "/it/projects/", "/it/resources/", "/it/lab/", "/it/library/", "/it/recruiter/", "/es/projects/"]
+ROUTES = ["/", "/it/", "/es/", "/it/projects/", "/it/resources/", "/it/lab/", "/it/library/", "/it/recruiter/", "/es/projects/", "/it/links/", "/it/projects/risto-lab/", "/it/projects/manzo-ai/", "/it/projects/torremolinos/", "/it/projects/lune-x/"]
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
     try:
@@ -20,6 +20,12 @@ with sync_playwright() as p:
                 assert "PORTFOLIO" in page.locator(".brand").inner_text(),route
                 assert page.locator(".site-footer").is_visible() or page.locator(".site-footer").count()==1,route
                 assert not page.evaluate("document.documentElement.scrollWidth>innerWidth+2"),route
+        expected=["risto-lab","manzo-ai","s-comodo","torremolinos","lune-x"]
+        for route in ["/it/","/it/projects/","/it/links/"]:
+            page.goto(BASE+route,wait_until="networkidle")
+            assert page.locator("[data-showcase-project]").evaluate_all("els=>els.map(e=>e.dataset.showcaseProject)")==expected,route
+            assert "Work in progress" in page.locator('[data-showcase-project="torremolinos"]').inner_text()
+            assert page.locator('a[href*="/projects/verum/"],a[href*="/projects/prometeus/"],a[href*="villa-pitosfori"]').count()==0,route
         page.goto(BASE+"/it/links/",wait_until="networkidle")
         for target in ["https://marcelojfc.github.io/manzo-ai/it/","https://marcelojfc.github.io/risto-lab/","https://marcelojfc.github.io/s-comodo/","https://marcelojfc.github.io/Lune_X/"]:
             assert page.locator('a[href="'+target+'"]').count()>0,target

@@ -1,3 +1,4 @@
+import { isArchivedPortfolioPath, showcaseCopy, getShowcaseProject } from './showcase.ts';
 import { type Locale, localizedPath, t } from './i18n.ts';
 
 export const siteOrigin = process.env.NEXT_PUBLIC_SITE_ORIGIN || 'http://127.0.0.1:3210';
@@ -16,6 +17,9 @@ export function pageMetadata(path: string, locale: Locale = 'en', title = 'Marce
     '/library/':['AI instruction library — Prometeus','Biblioteca di istruzioni AI — Prometeus','Biblioteca de instrucciones de IA — Prometeus'],
   };
   if (routeTitles[path]) title=routeTitles[path][localeIndex];
+  const selected=getShowcaseProject(path.match(/^\/projects\/([^/]+)\/$/)?.[1]||'');
+  if(selected){title=selected.name;description=selected.story[locale].summary;}
+  if(path==='/'){description=showcaseCopy[locale].homeDescription;title={it:'Marcelo Fernandez — RISTO-LAB e progetti digitali',en:'Marcelo Fernandez — RISTO-LAB and digital projects',es:'Marcelo Fernandez — RISTO-LAB y proyectos digitales'}[locale];}
   const legalDescriptions: Record<string, readonly string[]> = {
     '/legal/':['Ownership, project-based services, content scope and material rights for the portfolio of Marcelo Fernandez.','Identità, servizi su progetto, ambito dei contenuti e diritti sui materiali del portfolio di Marcelo Fernandez.','Identidad, servicios por proyecto, alcance de los contenidos y derechos sobre los materiales del portafolio de Marcelo Fernandez.'],
     '/legal/privacy/':['How the portfolio handles technical visits and email correspondence, with information about providers, retention and privacy rights.','Come il portfolio tratta i dati tecnici di visita e le comunicazioni email: fornitori, conservazione e diritti sulla privacy.','Cómo trata el portafolio los datos técnicos de visita y los correos: proveedores, conservación y derechos de privacidad.'],
@@ -27,9 +31,10 @@ export function pageMetadata(path: string, locale: Locale = 'en', title = 'Marce
   if (path === '/library/') description = t(locale, 'Structured instructions, training and documented workflows. Original library entries in Italian.');
   const canonical = absolute(localizedPath(path, locale));
   const project = path.match(/^\/projects\/(verum|prometeus|risto-lab)\/$/)?.[1];
-  const image = absolute(`/media/og-${project || 'portfolio'}.png`);
+  const image = absolute(selected ? `/media/showcase-${selected.id}.png` : isArchivedPortfolioPath(path) ? `/media/og-${project || 'portfolio'}.png` : '/media/showcase-portfolio.png');
   return {
     title, description,
+    robots: { index: !isArchivedPortfolioPath(path), follow: true },
     alternates: { canonical, languages: Object.fromEntries((['en', 'it', 'es'] as const).map(language => [language, absolute(localizedPath(path, language))])) },
     icons: { icon: [{ url: absolute('/favicon-32.png'), type: 'image/png', sizes: '32x32' }, { url: absolute('/favicon.ico'), type: 'image/x-icon', sizes: '16x16 32x32 48x48' }, { url: absolute('/favicon-192.png'), type: 'image/png', sizes: '192x192' }], apple: [{ url: absolute('/apple-touch-icon.png'), sizes: '180x180', type: 'image/png' }] },
     openGraph: { title, description, url: canonical, siteName: 'PORTFOLIO', type: 'website' as const, locale: locale === 'en' ? 'en_US' : locale === 'it' ? 'it_IT' : 'es_ES', images: [{ url: image, width: 1200, height: 630, alt: project ? title : 'Marcelo Fernandez / AI Evaluation, Training & Workflow Design' }] },

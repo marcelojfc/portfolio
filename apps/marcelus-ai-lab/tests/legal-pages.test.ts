@@ -1,3 +1,4 @@
+import { publicPortfolioPaths } from '../data/showcase.ts';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -35,7 +36,7 @@ test('published legal pages have canonical multilingual routes and are indexed',
   assert.doesNotMatch(pageEn, /robots: \{ index: false/);
   assert.doesNotMatch(routes, /robots: \{ index: false/);
   for (const path of ['legal/', 'legal/privacy/', 'legal/cookies/']) {
-    assert.ok(site.includes("'/" + path + "'"), 'approved legal path must appear in sitemap ' + path);
+    assert.ok(publicPortfolioPaths.includes("/" + path), 'approved legal path must appear in sitemap ' + path);
     assert.ok(routes.includes(path.replace(/\/$/, '')), 'missing localized route ' + path);
     assert.ok(footer.includes(path), 'missing footer link ' + path);
   }

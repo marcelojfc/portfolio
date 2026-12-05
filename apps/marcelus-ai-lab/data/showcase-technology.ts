@@ -1,0 +1,25 @@
+import type { Locale } from './i18n.ts';
+import type { ShowcaseId } from './showcase.ts';
+
+export const showcaseTechnology: Record<ShowcaseId, { stack: string[]; description: Record<Locale, string> }> = {
+  'risto-lab': { stack: ['Astro', 'TypeScript', 'HTML / CSS / JavaScript', 'GitHub Pages'], description: {
+    it: 'Astro e TypeScript organizzano percorsi e materiali. Gli strumenti operativi lavorano nel browser con HTML, CSS e JavaScript; alcune funzioni conservano i dati localmente e prevedono esportazione e importazione. La pubblicazione statica su GitHub Pages rende disponibili le pagine senza un server applicativo.',
+    en: 'Astro and TypeScript organize the learning paths and materials. Practical tools use HTML, CSS and JavaScript in the browser; some features store data locally and support export and import. Static publication on GitHub Pages makes pages available without an application server.',
+    es: 'Astro y TypeScript organizan los itinerarios y materiales. Las herramientas utilizan HTML, CSS y JavaScript en el navegador; algunas funciones guardan datos localmente y permiten exportarlos e importarlos. La publicación estática en GitHub Pages ofrece las páginas sin un servidor de aplicaciones.' } },
+  'manzo-ai': { stack: ['HTML / CSS / JavaScript', 'Python', 'GitHub Actions', 'GitHub Pages'], description: {
+    it: 'L’interfaccia usa HTML, CSS e JavaScript. Script Python e GitHub Actions preparano e pubblicano i contenuti, con controlli su collegamenti, sitemap e metadati. I percorsi nelle diverse lingue condividono una struttura coerente, così il lavoro editoriale e quello tecnico restano collegati.',
+    en: 'The interface uses HTML, CSS and JavaScript. Python scripts and GitHub Actions prepare and publish content, with checks for links, sitemaps and metadata. Language editions share a consistent structure, connecting editorial and technical work.',
+    es: 'La interfaz utiliza HTML, CSS y JavaScript. Scripts Python y GitHub Actions preparan y publican los contenidos, con controles de enlaces, sitemaps y metadatos. Las ediciones en distintos idiomas comparten una estructura coherente que conecta el trabajo editorial y técnico.' } },
+  's-comodo': { stack: ['Jekyll', 'Markdown / Liquid', 'HTML / CSS / JavaScript', 'GitHub Pages'], description: {
+    it: 'Jekyll trasforma i contenuti in Markdown e i modelli Liquid in pagine statiche. HTML, CSS e JavaScript curano lettura, navigazione e adattamento agli schermi. Rubriche, archivio, metadati e collegamenti alle fonti fanno parte della struttura editoriale del sito.',
+    en: 'Jekyll turns Markdown content and Liquid templates into static pages. HTML, CSS and JavaScript support reading, navigation and responsive layouts. Topic sections, archives, metadata and source links are part of the editorial structure.',
+    es: 'Jekyll transforma contenidos Markdown y plantillas Liquid en páginas estáticas. HTML, CSS y JavaScript cuidan la lectura, la navegación y la adaptación a las pantallas. Secciones, archivo, metadatos y enlaces a fuentes forman parte de la estructura editorial.' } },
+  'torremolinos': { stack: ['HTML / CSS / JavaScript', 'Node.js', 'Multilingual content', 'GitHub Pages'], description: {
+    it: 'La guida usa pagine statiche in HTML, CSS e JavaScript, con una procedura di costruzione in Node.js per le edizioni linguistiche. Sto lavorando sulla coerenza tra contenuti, percorsi e visualizzazione da smartphone. Le informazioni pubblicate restano soggette a verifica e aggiornamento.',
+    en: 'The guide uses static HTML, CSS and JavaScript pages, with a Node.js build process for language editions. I am refining consistency across content, navigation and mobile layouts. Published information still needs verification and updates.',
+    es: 'La guía utiliza páginas estáticas en HTML, CSS y JavaScript, con un proceso de construcción en Node.js para las ediciones lingüísticas. Estoy afinando la coherencia de contenidos, navegación y presentación móvil. La información publicada requiere verificación y actualizaciones.' } },
+  'lune-x': { stack: ['HTML / CSS / JavaScript', 'AI-assisted production', 'GitHub Pages'], description: {
+    it: 'Un sito statico in HTML, CSS e JavaScript presenta l’identità del progetto e i collegamenti di ascolto. Il lavoro creativo comprende scrittura, strumenti di produzione assistita dall’IA e cura della presentazione. Il sito rende questo percorso riconoscibile e consultabile anche da smartphone.',
+    en: 'A static HTML, CSS and JavaScript website presents the project identity and listening links. The creative work combines writing, AI-assisted production tools and presentation. The website makes that work recognizable and accessible on mobile too.',
+    es: 'Una web estática en HTML, CSS y JavaScript presenta la identidad del proyecto y sus enlaces de escucha. El trabajo creativo combina escritura, herramientas de producción asistida por IA y presentación. La web permite reconocer y consultar ese recorrido también desde el móvil.' } },
+};
