@@ -130,7 +130,7 @@ jobs:
           git -C "$publish_dir" commit -m "release: approved PORTFOLIO ${GITHUB_SHA:0:8}"
           git -C "$publish_dir" push origin HEAD:gh-pages
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Upload verified public website
         uses: actions/upload-pages-artifact@v4
         with:
