@@ -55,6 +55,9 @@ jobs:
           NEXT_PUBLIC_SITE_ORIGIN: https://marcelojfc.github.io
           NEXT_PUBLIC_BASE_PATH: /portfolio
         run: npm run build
+      - name: Validate the public five-project selection
+        working-directory: apps/marcelus-ai-lab
+        run: node scripts/check-public-showcase.mjs
       - name: Validate downloads, translations and approved CV
         shell: bash
         run: |

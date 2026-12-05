@@ -8,7 +8,7 @@ import { assetUrl, profile } from '@/data/portfolio';
 import { type Locale, localizedPath, unlocalizedPath, t } from '@/data/i18n';
 import { presentation } from '@/data/presentation';
 
-const links = [['/', 'home'], ['/services/', 'services'], ['/projects/', 'projects'], ['/about/', 'about'], ['/resources/', 'resources']] as const;
+const links = [['/', 'home'], ['/projects/', 'projects'], ['/services/', 'services'], ['/about/', 'about'], ['/resources/', 'resources']] as const;
 
 export function Navigation({ locale }: { locale: Locale }) {
   const path = usePathname();

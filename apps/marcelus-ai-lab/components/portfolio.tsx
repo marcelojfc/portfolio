@@ -1,3 +1,4 @@
+import { ShowcaseGrid } from './project-showcase';
 import Link from 'next/link';
 import { type Locale, localizedPath, t } from '@/data/i18n';
 import { ArrowRight, ArrowUpRight, BookOpen, FileDown, Globe2, GraduationCap, Mail, Newspaper, ScanLine, Workflow } from 'lucide-react';
@@ -6,22 +7,7 @@ import { type Project, type ProjectId, assetUrl, caseStudies, evidenceUrl, profi
 export const projectIcons = { prometeus: Workflow, verum: ScanLine, 'risto-lab': GraduationCap };
 
 export function ProjectGrid({ locale = 'en', evaluationFirst = false }: { locale?: Locale; evaluationFirst?: boolean }) {
-  const ordered = evaluationFirst ? [...projects].sort((a, b) => Number(b.id === 'verum') - Number(a.id === 'verum')) : projects;
-  return <div className="project-grid">{ordered.map(project => <ProjectCard key={project.id} project={project} locale={locale} />)}
-    <Link href={localizedPath('/projects/s-comodo/', locale)} className="project-card project-s-comodo">
-      <div className="project-card-top"><span className="project-icon"><Newspaper size={23} strokeWidth={1.6} aria-hidden="true" /></span><ArrowUpRight className="project-arrow" size={20} aria-hidden="true" /></div>
-      <h3>S-COMODO</h3>
-      <p className="project-domain">{locale === 'it' ? 'Editoria indipendente · Online' : locale === 'es' ? 'Editorial independiente · En línea' : 'Independent editorial · Online'}</p>
-      <p className="project-description">{locale === 'it' ? 'Attualità, contesto storico e fonti, con uso dichiarato dell’AI e revisione editoriale umana.' : locale === 'es' ? 'Actualidad, contexto histórico y fuentes, con uso transparente de IA y revisión editorial humana.' : 'Current events, historical context and sources, with transparent AI assistance and human editorial review.'}</p>
-      <div className="project-skills"><span>{locale === 'it' ? 'Sito editoriale pubblicato' : locale === 'es' ? 'Sitio editorial publicado' : 'Published editorial website'}</span></div>
-    </Link>
-    <Link href={localizedPath('/projects/villa-pitosfori/', locale)} className="project-card project-villa-pitosfori">
-      <div className="project-card-top"><span className="project-icon"><Globe2 size={23} strokeWidth={1.6} aria-hidden="true" /></span><ArrowUpRight className="project-arrow" size={20} aria-hidden="true" /></div>
-      <h3>Villa All&apos;Ombra dei Pitosfori</h3>
-      <p className="project-domain">{locale === 'it' ? 'Sito web · Progetto realizzato' : locale === 'es' ? 'Sitio web · Proyecto realizado' : 'Website · Completed work'}</p>
-      <p className="project-description">{locale === 'it' ? 'Realizzazione del sito web per una villa nel Salento. Il sito ufficiale è consultabile online.' : locale === 'es' ? 'Creación del sitio web de una villa en Salento. El sitio oficial se puede visitar.' : 'Website creation for a holiday villa in Salento. The public website can be visited online.'}</p>
-      <div className="project-skills"><span>{locale === 'it' ? 'Realizzazione web' : locale === 'es' ? 'Creación web' : 'Website project'}</span></div>
-    </Link></div>;
+  return <ShowcaseGrid locale={locale}/>;
 }
 
 export function ProjectCard({ project, locale = 'en' }: { project: Project; locale?: Locale }) {

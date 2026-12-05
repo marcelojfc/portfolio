@@ -1,3 +1,5 @@
+import { getShowcaseProject, showcaseProjects } from '@/data/showcase';
+import { ShowcaseDetail } from '@/components/project-showcase';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import Link from 'next/link';
 import { type Locale, localizedPath, t } from '@/data/i18n';
@@ -11,17 +13,21 @@ import { ProjectDemo } from '@/components/demos';
 import { pageMetadata } from '@/data/site-metadata';
 import { VerumTechnique } from '@/components/verum-technique';
 
-export function generateStaticParams() { return projects.map(project => ({ slug: project.id })); }
+export function generateStaticParams() { return [...new Set([...projects.map(project=>project.id),...showcaseProjects.filter(project=>project.id!=='s-comodo').map(project=>project.id)])].map(slug=>({slug})); }
 export const dynamicParams = false;
 type Props = { params: Promise<{ slug: string; locale?: Locale }> };
 export async function generateMetadata({ params }: Props) {
   const { slug, locale = 'en' } = await params;
+  const selected=getShowcaseProject(slug);
+  if(selected)return pageMetadata(`/projects/${slug}/`,locale,selected.name,selected.story[locale].summary);
   const project = projects.find(item => item.id === slug);
   return pageMetadata(`/projects/${slug}/`, locale, project?.name || 'Project', project ? t(locale, project.description) : undefined);
 }
 export default async function ProjectPage({ params }: Props) {
   const { slug, locale = 'en' } = await params;
   const tr = (text: string) => t(locale, text);
+  const selected=getShowcaseProject(slug);
+  if(selected)return <ShowcaseDetail project={selected} locale={locale}/>;
   const project = projects.find(item => item.id === slug);
   if (!project) notFound();
   const Icon = projectIcons[project.id];

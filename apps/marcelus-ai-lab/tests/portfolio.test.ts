@@ -6,7 +6,7 @@ import { projects, caseStudies, profile, evidenceUrl, sourceCommit } from '../da
 import { projectDetails } from '../data/project-details.ts';
 import { getSample } from '../data/fixtures.ts';
 
-test('the approved scope has exactly three unique projects', () => {
+test('the historical evidence archive retains its three source projects', () => {
   assert.deepEqual(projects.map(project => project.id), ['prometeus', 'verum', 'risto-lab']);
   assert.equal(new Set(projects.map(project => project.id)).size, 3);
 });

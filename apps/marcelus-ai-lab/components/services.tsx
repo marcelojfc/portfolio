@@ -79,8 +79,8 @@ export function ContactPage({locale='en'}:{locale?:Locale}) {
 export function ResourceLinks({locale}:{locale:Locale}) {
   const c=presentation[locale];
   return <nav className="resource-directory" aria-label={c.nav.resources}>
-    <Link href={localizedPath('/library/',locale)}>{c.library}<ArrowUpRight size={15} aria-hidden="true"/></Link>
-    <Link href={localizedPath('/lab/',locale)}>{c.lab}<ArrowUpRight size={15} aria-hidden="true"/></Link>
+    <Link href={localizedPath('/projects/manzo-ai/',locale)}>MANZO AI</Link>
+    <Link href={localizedPath('/projects/risto-lab/',locale)}>RISTO-LAB</Link>
     <a href="https://www.agensi.io/creators/marcelo-javier-fernandez-caballero" target="_blank" rel="noopener noreferrer">{c.skills}<ArrowUpRight size={15} aria-hidden="true"/></a>
     <a href="https://www.agensi.io/skills/verum-output-reviewer" target="_blank" rel="noopener noreferrer">{locale==='it'?'Prova VERUM Output Reviewer (gratis)':locale==='es'?'Probar VERUM Output Reviewer (gratis)':'Try VERUM Output Reviewer (free)'}<ArrowUpRight size={15} aria-hidden="true"/></a>
   </nav>;

@@ -1,3 +1,5 @@
+import { showcaseProjects, showcaseCopy } from '@/data/showcase';
+import { ShowcaseDetail } from '@/components/project-showcase';
 import { notFound } from 'next/navigation';
 import Home from '@/app/(english)/page';
 import Projects from '@/app/(english)/projects/page';
@@ -19,7 +21,7 @@ import { ServicesPage, ContactPage } from '@/components/services';
 import { LinkHub } from '@/components/link-hub';
 import { presentation } from '@/data/presentation';
 
-const routes = ['', 'links', 'services', 'contact', 'projects', 'projects/s-comodo', 'projects/villa-pitosfori', 'resources', ...projects.map(item => `projects/${item.id}`), 'lab', 'library', 'cases', ...caseStudies.map(item => `cases/${item.id}`), 'about', 'recruiter', 'legal', 'legal/privacy', 'legal/cookies'];
+const routes = [...new Set([...showcaseProjects.map(project=>`projects/${project.id}`),'', 'links', 'services', 'contact', 'projects', 'projects/s-comodo', 'projects/villa-pitosfori', 'resources', ...projects.map(item => `projects/${item.id}`), 'lab', 'library', 'cases', ...caseStudies.map(item => `cases/${item.id}`), 'about', 'recruiter', 'legal', 'legal/privacy', 'legal/cookies'])];
 export const dynamicParams = false;
 export function generateStaticParams() { return ['it', 'es'].flatMap(locale => routes.map(route => ({ locale, segments: route ? route.split('/') : [] }))); }
 type Props = { params: Promise<{ locale: string; segments?: string[] }> };
@@ -28,15 +30,18 @@ export async function generateMetadata({ params }: Props) {
   const { locale, segments = [] } = await params;
   if (locale !== 'it' && locale !== 'es') return {};
   const route = segments.join('/');
+  const selected=showcaseProjects.find(project=>route===`projects/${project.id}`);
+  if(selected)return pageMetadata(`/${route}/`,locale,selected.name,selected.story[locale].summary);
+
   if (route === '' || route === 'about' || route === 'services' || route === 'contact') {
     const c=presentation[locale];
     const title=route===''?`${profile.name} — ${locale==='it'?'Siti web, AI e formazione':'Sitios web, IA y formación'}`:route==='about'?`${c.nav.about} — ${profile.name}`:c.nav[route];
     const description=route==='services'?c.servicesPageIntro:route==='contact'?c.contactPageIntro:route==='about'?c.aboutText:c.homeDescription;
     return pageMetadata(route?`/${route}/`:'/',locale,title,description);
   }
-  if (route === 'projects') return pageMetadata('/projects/',locale,`${presentation[locale].nav.projects} — ${profile.name}`,locale==='it'?'Siti web, istruzioni AI e formazione pratica: esplora lavori pubblicati e progetti documentati di Marcelo Fernandez.':'Sitios web, instrucciones de IA y formación práctica: explora trabajos publicados y proyectos documentados de Marcelo Fernandez.');
+  if (route === 'projects') return pageMetadata('/projects/',locale,`${presentation[locale].nav.projects} — ${profile.name}`,showcaseCopy[locale].homeDescription);
   if (route === 'links') {
-    return pageMetadata('/links/', locale, locale === 'it' ? 'Tutti i progetti e profili' : 'Todos los proyectos y perfiles', locale === 'it' ? 'Tutti i progetti di Marcelo Fernandez: MANZO AI, RISTO-LAB, S-COMODO, Lune_X, Torremolinos, Villa All’Ombra dei Pitosfori, GitHub, Agensi e LinkedIn.' : 'Todos los proyectos de Marcelo Fernandez: MANZO AI, RISTO-LAB, S-COMODO, Lune_X, Torremolinos, Villa All’Ombra dei Pitosfori, GitHub, Agensi y LinkedIn.');
+    return pageMetadata('/links/', locale, locale === 'it' ? 'Tutti i progetti e profili' : 'Todos los proyectos y perfiles', locale === 'it' ? showcaseCopy.it.homeDescription : showcaseCopy.es.homeDescription);
   }
   if (route === 'resources') {
     return pageMetadata('/resources/', locale, locale === 'it' ? 'Risorse gratuite' : 'Recursos gratuitos', locale === 'it' ? 'Checklist e modelli gratuiti per risposte AI, istruzioni più chiare e lezioni. Download diretto senza registrazione.' : 'Plantillas gratuitas para revisar respuestas de IA, escribir instrucciones y planificar clases. Descarga directa sin registro.');
@@ -70,6 +75,9 @@ export default async function LocalizedPage({ params }: Props) {
   const { locale, segments = [] } = await params;
   if (locale !== 'it' && locale !== 'es') notFound();
   const route = segments.join('/');
+  const selected=showcaseProjects.find(project=>route===`projects/${project.id}`);
+  if(selected)return <ShowcaseDetail project={selected} locale={locale}/>;
+
   if (!routes.includes(route)) notFound();
   const pageParams = Promise.resolve<{ locale: Locale }>({ locale });
   if (route === '') return <Home params={pageParams} />;
