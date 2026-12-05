@@ -19,7 +19,7 @@ export const siteMetadata: Metadata = {
 
 export default function SiteLayout({ children, locale }: Readonly<{ children: React.ReactNode; locale: Locale }>) {
   const c = presentation[locale];
-  const person = { '@context': 'https://schema.org', '@type': 'Person', '@id': absoluteUrl('/#marcelo-fernandez'), name: profile.name, url: absoluteUrl(localizedPath('/about/', locale)), sameAs: [profile.linkedin, 'https://github.com/marcelojfc'] };
+  const person = { '@context': 'https://schema.org', '@type': 'Person', '@id': absoluteUrl('/#marcelo-fernandez'), name: profile.name, url: absoluteUrl(localizedPath('/about/', locale)), sameAs: [profile.linkedin] };
   const website={'@context':'https://schema.org','@type':'WebSite','@id':absoluteUrl('/#website'),name:'PORTFOLIO',alternateName:`${profile.name} — ${c.portfolio}`,url:absoluteUrl('/'),inLanguage:['en','it','es'],publisher:{'@id':person['@id']}};
   return <html lang={locale} data-theme="light" suppressHydrationWarning><body>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({'@context':'https://schema.org','@graph':[person,website]}).replace(/</g, '\\u003c') }} />
