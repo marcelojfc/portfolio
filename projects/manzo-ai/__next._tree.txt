@@ -1,0 +1,8 @@
+:HL["/portfolio/_next/static/chunks/256p4glww4tdw.css","style"]
+:HL["/portfolio/_next/static/chunks/06kq6g6vncmrd.css","style"]
+:HL["/portfolio/_next/static/chunks/3prekpt3ubcb0.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"manzo-ai","s":["s-comodo","villa-pitosfori"]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(english)","h":131120,"c":"$Q2"}]]
+0:{"b":"A-1rblrQQmTqM2_9MKWZb","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
