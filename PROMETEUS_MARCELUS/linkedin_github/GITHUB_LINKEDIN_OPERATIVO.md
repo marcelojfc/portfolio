@@ -65,7 +65,7 @@ Card iniziali:
 
 ### Usa Prometeus Marcelus
 
-https://github.com/manzo8b/marcelus-v-v01/blob/main/PROMETEUS_MARCELUS/USA_PROMETEUS_MARCELUS.md
+https://github.com/marcelojfc/portfolio/blob/main/PROMETEUS_MARCELUS/USA_PROMETEUS_MARCELUS.md
 
 Descrizione:
 Guida pubblica per usare Prometeus Marcelus, AI Prompt Architect in italiano per prompt verificati, sicuri e utili.
@@ -79,7 +79,7 @@ Repository pubblico con SUPERBIBLIOTECA_MARCELO, prompt, metodo operativo e docu
 
 ### Test 10 Utenti Prometeus Marcelus
 
-https://github.com/manzo8b/marcelus-v-v01/blob/main/PROMETEUS_MARCELUS/test_feedback/TEST_10_UTENTI_PROMETEUS.md
+https://github.com/marcelojfc/portfolio/blob/main/PROMETEUS_MARCELUS/test_feedback/TEST_10_UTENTI_PROMETEUS.md
 
 Descrizione:
 Test pratico per verificare qualita, utilita e prudenza delle risposte del GPT.

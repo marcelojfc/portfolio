@@ -4,7 +4,7 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Formazione | [prompts/formazione.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/formazione.md) | Formazione professionale, lezioni, materiali didattici e percorsi. |
+| 100 prompt Formazione | [prompts/formazione.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/formazione.md) | Formazione professionale, lezioni, materiali didattici e percorsi. |
 
 ## Regola di uso
 

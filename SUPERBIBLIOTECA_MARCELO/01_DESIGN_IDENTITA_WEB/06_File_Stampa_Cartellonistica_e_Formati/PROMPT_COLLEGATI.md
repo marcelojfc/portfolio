@@ -4,7 +4,7 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Design | [prompts/design.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/design.md) | Design, identita visiva, grafica, loghi, mockup e comunicazione visuale. |
+| 100 prompt Design | [prompts/design.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/design.md) | Design, identita visiva, grafica, loghi, mockup e comunicazione visuale. |
 
 ## Regola di uso
 

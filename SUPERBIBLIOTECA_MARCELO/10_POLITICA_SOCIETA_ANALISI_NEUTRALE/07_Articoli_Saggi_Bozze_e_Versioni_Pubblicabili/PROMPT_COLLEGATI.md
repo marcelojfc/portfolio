@@ -4,7 +4,7 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 50 prompt Politica Analisi Partiti | [prompts/14-politica-analisi-partiti/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/14-politica-analisi-partiti/prompts.md) | Politica, partiti, analisi neutrale, fonti, bias e scenari. |
+| 50 prompt Politica Analisi Partiti | [prompts/14-politica-analisi-partiti/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/14-politica-analisi-partiti/prompts.md) | Politica, partiti, analisi neutrale, fonti, bias e scenari. |
 
 ## Regola di uso
 

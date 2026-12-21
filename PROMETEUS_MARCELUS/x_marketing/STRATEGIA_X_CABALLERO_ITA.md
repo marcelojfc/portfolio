@@ -268,7 +268,7 @@ https://github.com/manzo8b/marcelus-v-v01
 Quando il pubblico e non tecnico, usare:
 
 ```text
-https://github.com/manzo8b/marcelus-v-v01/blob/main/PROMETEUS_MARCELUS/START_HERE.md
+https://github.com/marcelojfc/portfolio/blob/main/PROMETEUS_MARCELUS/START_HERE.md
 ```
 
 ## Piano 14 giorni
