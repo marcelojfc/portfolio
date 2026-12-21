@@ -40,8 +40,8 @@ The next iteration provides a browser UI around this same Python engine: a local
 
 ## Get involved
 
-A **GitHub star** helps others discover this work. For reproducible bug reports or feedback on generated pages, open an [issue on MARCELUS](https://github.com/manzo8b/marcelus/issues/new) and include your Python version, the example sector and expected vs actual result. Do not include personal/client data.
+A **GitHub star** helps others discover this work. For reproducible bug reports or feedback on generated pages, open an [issue on MARCELUS](https://github.com/marcelojfc/portfolio/issues/new) and include your Python version, the example sector and expected vs actual result. Do not include personal/client data.
 
 **Status:** public technical demonstration. Generated content is synthetic and requires human review before publication. Full browser/device QA, copyright review, accessibility verification and deployment checks remain separate. The code's redistribution license is not yet specified; do not assume that public source availability grants a commercial reuse license. Full third-party skills or binaries are not bundled.
 
-[**MARCELUS AI LAB portfolio**](https://manzo8b.github.io/marcelus/it/) · [**MANZO AI Academy**](https://manzo8b.github.io/manzo-ai/it/)
+[**MARCELUS AI LAB portfolio**](https://marcelojfc.github.io/portfolio/it/) · [**MANZO AI Academy**](https://marcelojfc.github.io/manzo-ai/it/)

@@ -4,8 +4,8 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 50 prompt Contabilita Ristorazione | [prompts/12-contabilita-ristorazione/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/12-contabilita-ristorazione/prompts.md) | Contabilita ristorativa, food cost, beverage cost, andamento bar e margini. |
-| 50 prompt Bar Periferia Romana | [prompts/13-bar-periferia-romana/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/13-bar-periferia-romana/prompts.md) | Bar periferia romana, Gratta e Vinci, stagionalita e gestione incassi. |
+| 50 prompt Contabilita Ristorazione | [prompts/12-contabilita-ristorazione/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/12-contabilita-ristorazione/prompts.md) | Contabilita ristorativa, food cost, beverage cost, andamento bar e margini. |
+| 50 prompt Bar Periferia Romana | [prompts/13-bar-periferia-romana/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/13-bar-periferia-romana/prompts.md) | Bar periferia romana, Gratta e Vinci, stagionalita e gestione incassi. |
 
 ## Regola di uso
 

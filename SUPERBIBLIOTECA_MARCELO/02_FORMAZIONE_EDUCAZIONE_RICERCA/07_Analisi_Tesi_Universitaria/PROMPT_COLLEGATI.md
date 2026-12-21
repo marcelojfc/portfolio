@@ -4,7 +4,7 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| Prompt Analisi Tesi Universitaria | [prompts/tesi-universitaria.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/tesi-universitaria.md) | Analisi critica e metodologica di una tesi universitaria. |
+| Prompt Analisi Tesi Universitaria | [prompts/tesi-universitaria.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/tesi-universitaria.md) | Analisi critica e metodologica di una tesi universitaria. |
 
 ## Regola di uso
 

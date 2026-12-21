@@ -4,9 +4,9 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Sicurezza | [prompts/sicurezza.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/sicurezza.md) | Sicurezza generale, prevenzione, procedure e checklist. |
-| 50 prompt Prevenzione Cittadini | [prompts/18-prevenzione-cittadini-emergenze/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/18-prevenzione-cittadini-emergenze/prompts.md) | Prevenzione cittadini, caldo, blackout, fragilita, famiglia, quartiere e checklist. |
-| 50 prompt Autostrada Emergenze Legale | [prompts/17-autostrada-emergenze-legale/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/17-autostrada-emergenze-legale/prompts.md) | Emergenze autostrada, forature, carro attrezzi, gommista, prove e verifica legale. |
+| 100 prompt Sicurezza | [prompts/sicurezza.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/sicurezza.md) | Sicurezza generale, prevenzione, procedure e checklist. |
+| 50 prompt Prevenzione Cittadini | [prompts/18-prevenzione-cittadini-emergenze/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/18-prevenzione-cittadini-emergenze/prompts.md) | Prevenzione cittadini, caldo, blackout, fragilita, famiglia, quartiere e checklist. |
+| 50 prompt Autostrada Emergenze Legale | [prompts/17-autostrada-emergenze-legale/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/17-autostrada-emergenze-legale/prompts.md) | Emergenze autostrada, forature, carro attrezzi, gommista, prove e verifica legale. |
 
 ## Regola di uso
 

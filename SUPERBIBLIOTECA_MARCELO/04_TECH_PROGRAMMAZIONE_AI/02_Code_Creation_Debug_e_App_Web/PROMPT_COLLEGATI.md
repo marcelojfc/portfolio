@@ -4,8 +4,8 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Programmazione Risk Code AML Sicurezza Terminal | [prompts/programmazione-risk-code-aml-sicurezza-terminal.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/programmazione-risk-code-aml-sicurezza-terminal.md) | Programmazione, codice, risk, AML, sicurezza aziendale e Terminal Mac. |
-| 100 prompt Siti Web | [prompts/siti-web.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/siti-web.md) | Siti web, landing page, contenuti digitali e struttura web. |
+| 100 prompt Programmazione Risk Code AML Sicurezza Terminal | [prompts/programmazione-risk-code-aml-sicurezza-terminal.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/programmazione-risk-code-aml-sicurezza-terminal.md) | Programmazione, codice, risk, AML, sicurezza aziendale e Terminal Mac. |
+| 100 prompt Siti Web | [prompts/siti-web.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/siti-web.md) | Siti web, landing page, contenuti digitali e struttura web. |
 
 ## Regola di uso
 

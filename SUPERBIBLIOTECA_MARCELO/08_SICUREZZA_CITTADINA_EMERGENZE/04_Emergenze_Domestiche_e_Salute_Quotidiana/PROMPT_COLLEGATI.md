@@ -4,8 +4,8 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 50 prompt Prevenzione Cittadini | [prompts/18-prevenzione-cittadini-emergenze/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/18-prevenzione-cittadini-emergenze/prompts.md) | Prevenzione cittadini, caldo, blackout, fragilita, famiglia, quartiere e checklist. |
-| 100 prompt Salute Cittadini Pronto Soccorso | [prompts/19-salute-cittadini-pronto-soccorso/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/19-salute-cittadini-pronto-soccorso/prompts.md) | Salute informativa, pronto soccorso, medico di famiglia, attese, triage e documenti. |
+| 50 prompt Prevenzione Cittadini | [prompts/18-prevenzione-cittadini-emergenze/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/18-prevenzione-cittadini-emergenze/prompts.md) | Prevenzione cittadini, caldo, blackout, fragilita, famiglia, quartiere e checklist. |
+| 100 prompt Salute Cittadini Pronto Soccorso | [prompts/19-salute-cittadini-pronto-soccorso/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/19-salute-cittadini-pronto-soccorso/prompts.md) | Salute informativa, pronto soccorso, medico di famiglia, attese, triage e documenti. |
 
 ## Regola di uso
 

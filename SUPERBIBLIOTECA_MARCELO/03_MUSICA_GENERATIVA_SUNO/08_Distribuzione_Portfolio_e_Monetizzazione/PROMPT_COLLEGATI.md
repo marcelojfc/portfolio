@@ -4,8 +4,8 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Album Musicale SUNO | [prompts/album-musicale-suno.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/album-musicale-suno.md) | Album musicali, lyrics, generi, prompt SUNO e visual musicali. |
-| 50 prompt GitHub Funzionalita Praticita | [prompts/15-github-funzionalita-praticita/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/15-github-funzionalita-praticita/prompts.md) | GitHub pratico, README, repository, portfolio e gestione progetti. |
+| 100 prompt Album Musicale SUNO | [prompts/album-musicale-suno.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/album-musicale-suno.md) | Album musicali, lyrics, generi, prompt SUNO e visual musicali. |
+| 50 prompt GitHub Funzionalita Praticita | [prompts/15-github-funzionalita-praticita/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/15-github-funzionalita-praticita/prompts.md) | GitHub pratico, README, repository, portfolio e gestione progetti. |
 
 ## Regola di uso
 

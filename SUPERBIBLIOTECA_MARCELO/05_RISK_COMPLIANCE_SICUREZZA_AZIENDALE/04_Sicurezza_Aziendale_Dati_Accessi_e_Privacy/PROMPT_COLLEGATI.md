@@ -4,9 +4,9 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Programmazione Risk Code AML Sicurezza Terminal | [prompts/programmazione-risk-code-aml-sicurezza-terminal.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/programmazione-risk-code-aml-sicurezza-terminal.md) | Programmazione, codice, risk, AML, sicurezza aziendale e Terminal Mac. |
-| 100 prompt Sicurezza | [prompts/sicurezza.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/sicurezza.md) | Sicurezza generale, prevenzione, procedure e checklist. |
-| 100 prompt FREE Azienda HR Studio Medico Cardiologia | [prompts/16-free-azienda-hr-medico-cardiologia/prompts-free.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/16-free-azienda-hr-medico-cardiologia/prompts-free.md) | Azienda, HR, studio medico, front office, privacy pazienti e cardiologia informativa. |
+| 100 prompt Programmazione Risk Code AML Sicurezza Terminal | [prompts/programmazione-risk-code-aml-sicurezza-terminal.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/programmazione-risk-code-aml-sicurezza-terminal.md) | Programmazione, codice, risk, AML, sicurezza aziendale e Terminal Mac. |
+| 100 prompt Sicurezza | [prompts/sicurezza.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/sicurezza.md) | Sicurezza generale, prevenzione, procedure e checklist. |
+| 100 prompt FREE Azienda HR Studio Medico Cardiologia | [prompts/16-free-azienda-hr-medico-cardiologia/prompts-free.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/16-free-azienda-hr-medico-cardiologia/prompts-free.md) | Azienda, HR, studio medico, front office, privacy pazienti e cardiologia informativa. |
 
 ## Regola di uso
 

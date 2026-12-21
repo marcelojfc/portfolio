@@ -101,7 +101,7 @@ VERUM deve produrre:
 ## Link pubblico GitHub
 
 ```text
-https://github.com/manzo8b/marcelus-v-v01/tree/main/FACT_CHECK_INDIPENDENTE
+https://github.com/marcelojfc/portfolio/tree/main/FACT_CHECK_INDIPENDENTE
 ```
 
 ## Nota strategica

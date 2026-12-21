@@ -4,7 +4,7 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 50 prompt Autostrada Emergenze Legale | [prompts/17-autostrada-emergenze-legale/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/17-autostrada-emergenze-legale/prompts.md) | Emergenze autostrada, forature, carro attrezzi, gommista, prove e verifica legale. |
+| 50 prompt Autostrada Emergenze Legale | [prompts/17-autostrada-emergenze-legale/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/17-autostrada-emergenze-legale/prompts.md) | Emergenze autostrada, forature, carro attrezzi, gommista, prove e verifica legale. |
 
 ## Regola di uso
 

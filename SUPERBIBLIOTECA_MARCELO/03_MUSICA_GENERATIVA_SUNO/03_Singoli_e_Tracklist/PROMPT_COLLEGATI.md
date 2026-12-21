@@ -4,7 +4,7 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Album Musicale SUNO | [prompts/album-musicale-suno.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/album-musicale-suno.md) | Album musicali, lyrics, generi, prompt SUNO e visual musicali. |
+| 100 prompt Album Musicale SUNO | [prompts/album-musicale-suno.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/album-musicale-suno.md) | Album musicali, lyrics, generi, prompt SUNO e visual musicali. |
 
 ## Regola di uso
 

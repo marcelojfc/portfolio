@@ -4,8 +4,8 @@ Questa sotto-area contiene i collegamenti operativi ai prompt Marcelus gia pubbl
 
 | Raccolta prompt | File originale | Perche appartiene a questa area |
 |---|---|---|
-| 100 prompt Informazioni per Quartiere | [prompts/informazioni-quartiere.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/informazioni-quartiere.md) | Informazioni locali, servizi, quartiere, cittadini e numeri utili. |
-| 50 prompt Prevenzione Cittadini | [prompts/18-prevenzione-cittadini-emergenze/prompts.md](https://github.com/manzo8b/marcelus-v-v01/blob/main/prompts/18-prevenzione-cittadini-emergenze/prompts.md) | Prevenzione cittadini, caldo, blackout, fragilita, famiglia, quartiere e checklist. |
+| 100 prompt Informazioni per Quartiere | [prompts/informazioni-quartiere.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/informazioni-quartiere.md) | Informazioni locali, servizi, quartiere, cittadini e numeri utili. |
+| 50 prompt Prevenzione Cittadini | [prompts/18-prevenzione-cittadini-emergenze/prompts.md](https://github.com/marcelojfc/portfolio/blob/main/prompts/18-prevenzione-cittadini-emergenze/prompts.md) | Prevenzione cittadini, caldo, blackout, fragilita, famiglia, quartiere e checklist. |
 
 ## Regola di uso
 
