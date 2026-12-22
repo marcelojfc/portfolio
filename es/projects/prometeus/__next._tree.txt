@@ -1,9 +1,9 @@
 :HL["/portfolio/_next/static/chunks/11o2zpki238ek.css","style"]
 :HL["/portfolio/_next/static/chunks/27yljrmq2x3y-.css","style"]
-:HL["/portfolio/_next/static/chunks/2y798vg955s3u.css","style"]
+:HL["/portfolio/_next/static/chunks/2dcbhe4q7u0_7.css","style"]
 :HL["/portfolio/media/manzo-mark.svg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"prometeus","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"es","s":["about","cases","contact","lab","legal","library","links","projects","recruiter","resources","services"]},"h":196656,"c":"$Q2"}]]
-0:{"b":"EXRpuC6Do_wo9ZtvMxfXW","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"IbHcGgBgRcCG1SOyTdSFR","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

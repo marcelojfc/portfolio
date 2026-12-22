@@ -1,10 +1,10 @@
 {
   "version": "0.3.1",
-  "sourceCommit": "3114bdc650be820b009b7aa26386d49315d6699f",
+  "sourceCommit": "414fdfdcd189b64ed28185f86a9937e52c4c1253",
   "sourceBranch": "main",
   "siteOrigin": "https://marcelojfc.github.io",
   "basePath": "/portfolio",
-  "builtAt": "2026-12-22T13:02:25.125Z",
+  "builtAt": "2026-12-22T13:07:12.919Z",
   "nodeVersion": "v24.16.0",
   "publicCvSha256": "c737892d5aeec7ffc479a72769c750e235899a1343994145ac7aa725b3bc2189"
 }
