@@ -12,7 +12,7 @@ export function ServiceCards({locale}:{locale:Locale}) {
   const c=presentation[locale];
   return <div className="service-grid">{c.services.map(service=>{
     const Icon=serviceIcons[service.id];
-    return <Link className="service-card" data-service={service.id} id={service.id==='instructions'?'skills':undefined} key={service.id} href={`${localizedPath('/services/',locale)}#${service.id}`}>
+    return <Link prefetch={false} className="service-card" data-service={service.id} id={service.id==='instructions'?'skills':undefined} key={service.id} href={`${localizedPath('/services/',locale)}#${service.id}`}>
       <Icon className="service-symbol" size={27} strokeWidth={1.5} aria-hidden="true"/>
       <h3>{service.title}</h3><p>{service.short}</p><span>{c.detail}<ArrowUpRight size={16} aria-hidden="true"/></span>
     </Link>;
@@ -28,7 +28,7 @@ export function ServicesPage({locale='en'}:{locale?:Locale}) {
         <p className={style.eyebrow}>{profile.name} · {c.nav.services}</p>
         <h1>{c.servicesPageTitle}</h1><p className={style.lead}>{c.servicesPageIntro}</p>
         <div className={style.heroActions}>
-          <Link className={`${style.button} ${style.primary}`} href={localizedPath('/contact/',locale)}>{c.nav.contact}<ArrowRight size={17} aria-hidden="true"/></Link>
+          <Link prefetch={false} className={`${style.button} ${style.primary}`} href={localizedPath('/contact/',locale)}>{c.nav.contact}<ArrowRight size={17} aria-hidden="true"/></Link>
           <a className={`${style.button} ${style.secondary}`} href="#service-details">{c.allServices}<ArrowRight size={17} aria-hidden="true"/></a>
         </div>
       </div>
@@ -47,10 +47,10 @@ export function ServicesPage({locale='en'}:{locale?:Locale}) {
         </div>
         <div className={style.delivery}>
           <h3>{c.delivery}</h3><ul>{service.delivery.map(item=><li key={item}><span><Check size={17} strokeWidth={2} aria-hidden="true"/></span>{item}</li>)}</ul>
-          <Link className={style.example} href={localizedPath(service.path,locale)}><span><small>{c.proof}</small><strong>{service.proof}</strong></span><ArrowUpRight size={21} aria-hidden="true"/></Link>
+          <Link prefetch={false} className={style.example} href={localizedPath(service.path,locale)}><span><small>{c.proof}</small><strong>{service.proof}</strong></span><ArrowUpRight size={21} aria-hidden="true"/></Link>
         </div>
         <footer className={style.panelFooter}>
-          <Link className={`${style.button} ${style.primary}`} href={localizedPath('/contact/',locale)}>{c.nav.contact}<ArrowRight size={17} aria-hidden="true"/></Link>
+          <Link prefetch={false} className={`${style.button} ${style.primary}`} href={localizedPath('/contact/',locale)}>{c.nav.contact}<ArrowRight size={17} aria-hidden="true"/></Link>
           <p><strong>{c.scope}.</strong> {service.scope}</p>
         </footer>
       </section>;
@@ -61,7 +61,7 @@ export function ServicesPage({locale='en'}:{locale?:Locale}) {
 
 export function ProjectContact({locale}:{locale:Locale}) {
   const c=presentation[locale];
-  return <section className="project-enquiry" aria-labelledby="project-enquiry-title"><div><h2 id="project-enquiry-title">{c.contactTitle}</h2><p>{c.contactText}</p></div><div><Link className="button button-primary" href={localizedPath('/contact/',locale)}>{c.nav.contact}<ArrowRight size={17} aria-hidden="true"/></Link><p className="small-note">{c.contactNote}</p></div></section>;
+  return <section className="project-enquiry" aria-labelledby="project-enquiry-title"><div><h2 id="project-enquiry-title">{c.contactTitle}</h2><p>{c.contactText}</p></div><div><Link prefetch={false} className="button button-primary" href={localizedPath('/contact/',locale)}>{c.nav.contact}<ArrowRight size={17} aria-hidden="true"/></Link><p className="small-note">{c.contactNote}</p></div></section>;
 }
 
 export function ContactPage({locale='en'}:{locale?:Locale}) {
@@ -72,15 +72,15 @@ export function ContactPage({locale='en'}:{locale?:Locale}) {
     <div className="contact-page-grid"><section><h2>{c.briefTitle}</h2><ol>{c.brief.map(item=><li key={item}>{item}</li>)}</ol><p>{c.contactText}</p></section>
       <section className="contact-panel" aria-label={c.email}><a className="button button-primary" href={`mailto:${profile.email}${projectEmail(locale)}`}><Mail size={18} aria-hidden="true"/>{c.email}</a><a className="public-email" href={`mailto:${profile.email}`}>{profile.email}</a><p>{c.emailHint}</p><a className="text-link" href={profile.linkedin} target="_blank" rel="noopener noreferrer">{c.linkedin}<ArrowUpRight size={15} aria-hidden="true"/></a></section>
     </div><p className="enquiry-note">{c.contactNote}</p>
-    <aside className="career-link"><BookOpen size={20} aria-hidden="true"/><div><p>{c.careerNote}</p><Link className="text-link" href={localizedPath('/recruiter/',locale)}>{c.recruiter}<ArrowRight size={15} aria-hidden="true"/></Link></div></aside>
+    <aside className="career-link"><BookOpen size={20} aria-hidden="true"/><div><p>{c.careerNote}</p><Link prefetch={false} className="text-link" href={localizedPath('/recruiter/',locale)}>{c.recruiter}<ArrowRight size={15} aria-hidden="true"/></Link></div></aside>
   </article>;
 }
 
 export function ResourceLinks({locale}:{locale:Locale}) {
   const c=presentation[locale];
   return <nav className="resource-directory" aria-label={c.nav.resources}>
-    <Link href={localizedPath('/projects/manzo-ai/',locale)}>MANZO AI</Link>
-    <Link href={localizedPath('/projects/risto-lab/',locale)}>RISTO-LAB</Link>
+    <Link prefetch={false} href={localizedPath('/projects/manzo-ai/',locale)}>MANZO AI</Link>
+    <Link prefetch={false} href={localizedPath('/projects/risto-lab/',locale)}>RISTO-LAB</Link>
     <a href="https://www.agensi.io/creators/marcelo-javier-fernandez-caballero" target="_blank" rel="noopener noreferrer">{c.skills}<ArrowUpRight size={15} aria-hidden="true"/></a>
     <a href="https://www.agensi.io/skills/verum-output-reviewer" target="_blank" rel="noopener noreferrer">{locale==='it'?'Prova VERUM Output Reviewer (gratis)':locale==='es'?'Probar VERUM Output Reviewer (gratis)':'Try VERUM Output Reviewer (free)'}<ArrowUpRight size={15} aria-hidden="true"/></a>
   </nav>;

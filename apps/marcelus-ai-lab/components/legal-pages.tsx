@@ -315,9 +315,9 @@ export function LegalPage({ locale, kind }: { locale: Locale; kind: LegalKind })
         </section>
       ))}
       <nav aria-label={l.more} className="mt-12 flex flex-wrap gap-x-6 gap-y-3 border-t border-[var(--line)] pt-6 text-sm">
-        <Link className="underline underline-offset-4" href={localizedPath('/legal/', locale)}>{l.notice}</Link>
-        <Link className="underline underline-offset-4" href={localizedPath('/legal/privacy/', locale)}>{l.privacy}</Link>
-        <Link className="underline underline-offset-4" href={localizedPath('/legal/cookies/', locale)}>{l.cookies}</Link>
+        <Link prefetch={false} className="underline underline-offset-4" href={localizedPath('/legal/', locale)}>{l.notice}</Link>
+        <Link prefetch={false} className="underline underline-offset-4" href={localizedPath('/legal/privacy/', locale)}>{l.privacy}</Link>
+        <Link prefetch={false} className="underline underline-offset-4" href={localizedPath('/legal/cookies/', locale)}>{l.cookies}</Link>
       </nav>
     </article>
   );

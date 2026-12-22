@@ -79,6 +79,6 @@ export function FreeResources({ locale = 'en' }: { locale?: Locale }) {
       })}
     </section>
     <div className={s.notice}><ShieldCheck size={20} aria-hidden="true"/><p>{c.notice}</p></div>
-    <Link href={localizedPath('/projects/',locale)} className={s.back}><ArrowLeft size={16} aria-hidden="true"/>{c.back}</Link>
+    <Link prefetch={false} href={localizedPath('/projects/',locale)} className={s.back}><ArrowLeft size={16} aria-hidden="true"/>{c.back}</Link>
   </article>;
 }

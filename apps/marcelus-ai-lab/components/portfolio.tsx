@@ -12,7 +12,7 @@ export function ProjectGrid({ locale = 'en', evaluationFirst = false }: { locale
 
 export function ProjectCard({ project, locale = 'en' }: { project: Project; locale?: Locale }) {
   const Icon = projectIcons[project.id];
-  return <Link href={localizedPath(`/projects/${project.id}/`, locale)} className={`project-card project-${project.id}`}>
+  return <Link prefetch={false} href={localizedPath(`/projects/${project.id}/`, locale)} className={`project-card project-${project.id}`}>
     <div className="project-card-top"><span className="project-icon"><Icon size={23} strokeWidth={1.6} /></span><ArrowUpRight className="project-arrow" size={20} /></div>
     <h3>{project.name}</h3><p className="project-domain">{t(locale, project.subtitle)}</p>
     <p className="project-description">{t(locale, project.description)}</p>
@@ -31,7 +31,7 @@ export function EvidenceList({ project, locale = 'en' }: { project: Project; loc
 
 export function CaseList({ projectId, locale = 'en', ids }: { projectId?: ProjectId; locale?: Locale; ids?: string[] }) {
   const selected = ids ? ids.map(id => { const item = caseStudies.find(item => item.id === id); if (!item) throw new Error(`Missing case: ${id}`); return item; }) : caseStudies.filter(item => !projectId || item.projectId === projectId);
-  return <div className="case-list">{selected.map(item => <Link key={item.id} href={localizedPath(`/cases/${item.id}/`, locale)} className={`case-row project-${item.projectId}`}><span className="case-number">{item.number}</span><div><p className="case-project">{projects.find(project => project.id === item.projectId)?.name}</p><h3>{t(locale, item.title)}</h3><p>{t(locale, item.summary)}</p></div><ArrowRight size={20} /></Link>)}</div>;
+  return <div className="case-list">{selected.map(item => <Link prefetch={false} key={item.id} href={localizedPath(`/cases/${item.id}/`, locale)} className={`case-row project-${item.projectId}`}><span className="case-number">{item.number}</span><div><p className="case-project">{projects.find(project => project.id === item.projectId)?.name}</p><h3>{t(locale, item.title)}</h3><p>{t(locale, item.summary)}</p></div><ArrowRight size={20} /></Link>)}</div>;
 }
 
 export function ContactBand({ locale = 'en' }: { locale?: Locale }) {
