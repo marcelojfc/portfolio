@@ -11,5 +11,5 @@ export function NotFoundContent() {
     setLocale(next); document.documentElement.lang = next;
     document.documentElement.dataset.theme = 'light';
   }, []);
-  return <main className="page-container"><div className="page-heading"><p className="eyebrow">404</p><h1>{t(locale, 'This page is not in the lab')}</h1><Link className="button button-primary" href={localizedPath('/', locale)}>{t(locale, 'Back to overview')}</Link><div className="document-links"><Link href="/">English</Link><Link href="/it/">Italiano</Link><Link href="/es/">Español</Link></div></div></main>;
+  return <main className="page-container"><div className="page-heading"><p className="eyebrow">404</p><h1>{t(locale, 'This page is not in the lab')}</h1><Link prefetch={false} className="button button-primary" href={localizedPath('/', locale)}>{t(locale, 'Back to overview')}</Link><div className="document-links"><Link prefetch={false} href="/">English</Link><Link prefetch={false} href="/it/">Italiano</Link><Link prefetch={false} href="/es/">Español</Link></div></div></main>;
 }
