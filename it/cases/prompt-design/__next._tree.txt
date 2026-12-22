@@ -1,7 +1,9 @@
-:HL["/portfolio/_next/static/chunks/256p4glww4tdw.css","style"]
-:HL["/portfolio/_next/static/chunks/06kq6g6vncmrd.css","style"]
-:HL["/portfolio/_next/static/chunks/3prekpt3ubcb0.css","style"]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"segments","t":"oc","k":"cases/prompt-design","s":[]},"h":65632,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"locale","t":"d","k":"it","s":["about","cases","contact","lab","legal","library","links","projects","recruiter","resources","services"]},"h":196720,"c":"$Q2"}]]
-0:{"b":"A-1rblrQQmTqM2_9MKWZb","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+:HL["/portfolio/_next/static/chunks/0omi-dw-zmq9b.css","style"]
+:HL["/portfolio/_next/static/chunks/1u60_5tw0g8sk.css","style"]
+:HL["/portfolio/_next/static/chunks/2y798vg955s3u.css","style"]
+:HL["/portfolio/media/manzo-mark.svg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"prompt-design","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"cases","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"it","s":["about","cases","contact","lab","legal","library","links","projects","recruiter","resources","services"]},"h":196656,"c":"$Q2"}]]
+0:{"b":"2P_ABsnlI2zrX-LdmDJHN","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

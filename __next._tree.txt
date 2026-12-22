@@ -1,6 +1,8 @@
-:HL["/portfolio/_next/static/chunks/256p4glww4tdw.css","style"]
-:HL["/portfolio/_next/static/chunks/06kq6g6vncmrd.css","style"]
-:HL["/portfolio/_next/static/chunks/3prekpt3ubcb0.css","style"]
+:HL["/portfolio/_next/static/chunks/0omi-dw-zmq9b.css","style"]
+:HL["/portfolio/_next/static/chunks/1u60_5tw0g8sk.css","style"]
+:HL["/portfolio/_next/static/chunks/2y798vg955s3u.css","style"]
+:HL["/portfolio/media/manzo-mark.svg","image"]
+:HL["/portfolio/media/site-risto-lab-640.webp","image",{"imageSrcSet":"/portfolio/media/site-risto-lab-640.webp 640w, /portfolio/media/site-risto-lab-1200.webp 1200w","imageSizes":"(max-width: 900px) 92vw, 520px","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(english)","h":48,"c":"$Q2"}]]
-0:{"b":"A-1rblrQQmTqM2_9MKWZb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2P_ABsnlI2zrX-LdmDJHN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
