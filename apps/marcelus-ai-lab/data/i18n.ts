@@ -2,19 +2,9 @@ import { contentTranslations } from './content-translations.ts';
 import { demoTranslations } from './demo-translations.ts';
 import { phase5Translations } from './phase5-translations.ts';
 import { growthTranslations } from './growth-translations.ts';
-export const locales = ['en', 'it', 'es'] as const;
-export type Locale = typeof locales[number];
+import { type Locale } from './locale-path.ts';
+export { locales, type Locale, isLocale, localeFromPath, unlocalizedPath, localizedPath } from './locale-path.ts';
 export type LocalizedProps = { params: Promise<{ locale?: Locale }> };
-export function isLocale(value: string): value is Locale { return locales.some(locale => locale === value); }
-export function localeFromPath(path: string): Locale {
-  const first = path.split('/')[1];
-  return isLocale(first) ? first : 'en';
-}
-export function unlocalizedPath(path: string) { return path.replace(/^\/(it|es)(?=\/|$)/, '') || '/'; }
-export function localizedPath(path: string, locale: Locale) {
-  const clean = unlocalizedPath(path);
-  return locale === 'en' ? clean : `/${locale}${clean}`;
-}
 
 // Editorial translations only. Documentary excerpts retain their original language.
 export const translations: [string, string, string][] = [

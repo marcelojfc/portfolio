@@ -13,3 +13,27 @@
 @media(max-width:560px){.introduction{padding-top:26px}.featured{padding:26px 22px;border-radius:24px;margin-bottom:52px}.featuredTitle h1,.detailTitle h1{font-size:42px}.statement{font-size:27px}.featuredIntro{font-size:17px}.grid{grid-template-columns:1fr;gap:18px}.firstCard{grid-column:auto}.card{padding:25px;border-radius:23px}.learningBoard{padding:24px}.section{padding-bottom:50px}.detailHero{padding:24px 0;margin-bottom:34px}.nextProject{align-items:flex-start;flex-direction:column;gap:22px}.nextProject>div{text-align:left}.actions{align-items:stretch}.actions>a{flex:1}.about h2{font-size:27px}}
 @media(prefers-reduced-motion:reduce){.card,.primary,.secondary{transition:none}.card:hover,.primary:hover,.secondary:hover{transform:none}}
 @media print{.card{break-inside:avoid;box-shadow:none}.learningBoard{transform:none;box-shadow:none}.projectNote{position:static}}
+
+/* Portfolio 2027 (21 Dec 2026): real H1 for the person, RISTO-LAB still first, real site screenshots on every project card. */
+.introduction{max-width:none;padding:clamp(40px,6vw,76px) 0 clamp(34px,4vw,52px)}
+.introduction h1{font-size:clamp(34px,4.6vw,62px);line-height:1.08;letter-spacing:-.04em;font-weight:720;color:#10233d;max-width:1120px;margin:16px 0 0;text-wrap:balance}
+.introActions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.featured{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(30px,4vw,56px)}
+.featuredTitle h2{font-size:clamp(40px,6vw,76px);line-height:1.08;letter-spacing:-.05em;font-weight:750;margin:0}
+.featuredShot{display:block;min-width:0}
+.featured .learningBoard{grid-column:1/-1;transform:none;display:grid;grid-template-columns:minmax(180px,.6fr) repeat(3,minmax(0,1fr));align-items:start;gap:8px 28px;padding:26px 30px;box-shadow:none}
+.featured .boardIcon{width:52px;height:52px;border-radius:16px;margin-bottom:4px;grid-column:1;grid-row:1}.featured .boardTitle{grid-column:1;grid-row:2}.featured .steps>div{grid-row:1/span 2}
+.featured .steps{display:contents}
+.featured .steps>div{border-top:0;border-left:1px solid #e6edf5;padding:4px 0 4px 20px}
+.steps h3{font-size:18px;font-weight:650;line-height:1.4;margin:0}
+.preview{display:block;overflow:hidden;border:1px solid #dfe6ef;border-radius:16px;background:#f4f6f9;box-shadow:0 18px 40px -32px #172a4280}
+.previewBar{display:flex;gap:6px;align-items:center;height:24px;padding:0 12px;background:#f4f6f9;border-bottom:1px solid #e4e9f0}
+.previewBar i{width:8px;height:8px;border-radius:50%;background:#d3dae4}
+.preview img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .35s ease}
+.card .preview{margin:-8px -8px 26px}
+.card:hover .preview img,.featuredShot:hover .preview img{transform:scale(1.025)}
+.firstCard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:44px;align-content:start}.firstCard>*{grid-column:1}.firstCard .preview{grid-column:2;grid-row:1/span 6;margin:0;align-self:center}
+@media(max-width:900px){.firstCard{display:flex}.firstCard .preview{margin:-8px -8px 26px}.featured{grid-template-columns:1fr}.featured .learningBoard{grid-template-columns:1fr 1fr 1fr;max-width:none}.featured .learningBoard>.boardIcon,.featured .learningBoard>.boardTitle{grid-column:1/-1;grid-row:auto}.featured .steps>div{grid-row:auto}}
+@media(max-width:560px){.introduction h1{font-size:33px;letter-spacing:-.03em}.introActions{flex-direction:column}.introActions>a,.actions>a{width:100%}.actions{flex-direction:column}.featured .learningBoard{grid-template-columns:1fr;padding:22px}.featured .steps>div{border-left:0;border-top:1px solid #e6edf5;padding:14px 0;grid-row:auto}.card .preview{margin:-6px -6px 22px;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.preview img{transition:none}.card:hover .preview img,.featuredShot:hover .preview img{transform:none}}
+@media print{.preview{display:none}}

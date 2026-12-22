@@ -3,6 +3,7 @@ import { GraduationCap, Sparkles, Newspaper, MapPinned, Music2 } from 'lucide-re
 import { type Locale, localizedPath } from '@/data/i18n';
 import { showcaseCopy, showcaseProjects, type ShowcaseProject } from '@/data/showcase';
 import { showcaseTechnology } from '@/data/showcase-technology';
+import { assetUrl } from '@/data/portfolio';
 import { Breadcrumbs } from './breadcrumbs';
 import s from './project-showcase.module.css';
 
@@ -12,13 +13,18 @@ export function ProjectStatus({ project, locale }: { project: ShowcaseProject; l
   return <span className={`${s.status} ${project.workInProgress ? s.wip : ''}`}>{project.workInProgress ? c.wip : c.online}</span>;
 }
 
+// Real screenshot of the published site (1280×800 viewport, captured 21 Dec 2026). Decorative: the card text names the project.
+export function SitePreview({ id, eager = false, sizes = '(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 560px' }: { id: ShowcaseProject['id']; eager?: boolean; sizes?: string }) {
+  return <span className={s.preview} aria-hidden="true"><span className={s.previewBar}><i/><i/><i/></span><img src={assetUrl(`/media/site-${id}-640.webp`)} srcSet={`${assetUrl(`/media/site-${id}-640.webp`)} 640w, ${assetUrl(`/media/site-${id}-1200.webp`)} 1200w`} sizes={sizes} width={1280} height={800} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" fetchPriority={eager ? 'high' : undefined}/></span>;
+}
+
 export function ShowcaseGrid({ locale, external = false, supporting = false }: { locale: Locale; external?: boolean; supporting?: boolean }) {
   const c = showcaseCopy[locale];
   const selection = supporting ? showcaseProjects.slice(1) : showcaseProjects;
   return <div className={s.grid} data-showcase-list>
     {selection.map(project => {
       const story = project.story[locale]; const Icon = icons[project.id];
-      const content = <><div className={s.cardTop}><span className={s.icon}><Icon size={25} strokeWidth={1.6} aria-hidden="true" /></span><ProjectStatus project={project} locale={locale}/></div><p className={s.category}>{story.category}</p><h3>{project.name}</h3><p className={s.cardHeadline}>{story.headline}</p><p className={s.summary}>{story.summary}</p><span className={s.cardAction}>{external ? project.workInProgress ? c.preview : c.visit : c.story}</span></>;
+      const content = <><SitePreview id={project.id}/><div className={s.cardTop}><span className={s.icon}><Icon size={25} strokeWidth={1.6} aria-hidden="true" /></span><ProjectStatus project={project} locale={locale}/></div><p className={s.category}>{story.category}</p><h3>{project.name}</h3><p className={s.cardHeadline}>{story.headline}</p><p className={s.summary}>{story.summary}</p><span className={s.cardAction}>{external ? project.workInProgress ? c.preview : c.visit : c.story}</span></>;
       const props = { className: `${s.card} ${!supporting && project.id === 'risto-lab' ? s.firstCard : ''}`, 'data-accent': project.accent, 'data-showcase-project': project.id };
       return external ? <a {...props} href={project.url} key={project.id} target="_blank" rel="noopener noreferrer" aria-label={`${project.name} · ${project.workInProgress ? c.wip : story.category}`}>{content}</a> : <Link {...props} href={localizedPath(`/projects/${project.id}/`, locale)} key={project.id}>{content}</Link>;
     })}
@@ -33,8 +39,9 @@ export function FeaturedRisto({ locale }: { locale: Locale }) {
     es: [['Prepara', 'Elige una clase y sus materiales.'], ['Lleva al aula', 'Organiza la explicación y las actividades.'], ['Practica', 'Conecta los contenidos con el trabajo diario.']],
   }[locale];
   return <section className={s.featured} data-showcase-project="risto-lab" aria-labelledby="featured-risto">
-    <div><p className={s.kicker}>{c.featured}</p><div className={s.featuredTitle}><h1 id="featured-risto">RISTO-LAB</h1><ProjectStatus project={project} locale={locale}/></div><p className={s.statement}>{story.headline}</p><p className={s.featuredIntro}>{story.summary}</p><div className={s.actions}><Link className={s.primary} href={localizedPath('/projects/risto-lab/', locale)}>{c.story}</Link><a className={s.secondary} href={project.url} target="_blank" rel="noopener noreferrer">{c.visit}</a></div></div>
-    <aside className={s.learningBoard} aria-label={story.category}><span className={s.boardIcon}><GraduationCap size={38} strokeWidth={1.5} aria-hidden="true"/></span><p className={s.boardTitle}>{story.category}</p><div className={s.steps}>{steps.map(([title,text])=><div key={title}><span className={s.stepMark} aria-hidden="true"/><div><h2>{title}</h2><p>{text}</p></div></div>)}</div></aside>
+    <div className={s.featuredText}><p className={s.kicker}>{c.featured}</p><div className={s.featuredTitle}><h2 id="featured-risto">RISTO-LAB</h2><ProjectStatus project={project} locale={locale}/></div><p className={s.statement}>{story.headline}</p><p className={s.featuredIntro}>{story.summary}</p><div className={s.actions}><Link className={s.primary} href={localizedPath('/projects/risto-lab/', locale)}>{c.story}</Link><a className={s.secondary} href={project.url} target="_blank" rel="noopener noreferrer">{c.visit}</a></div></div>
+    <a className={s.featuredShot} href={project.url} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true"><SitePreview id="risto-lab" eager sizes="(max-width: 900px) 92vw, 520px"/></a>
+    <aside className={s.learningBoard} aria-label={story.category}><span className={s.boardIcon}><GraduationCap size={28} strokeWidth={1.5} aria-hidden="true"/></span><p className={s.boardTitle}>{story.category}</p><div className={s.steps}>{steps.map(([title,text])=><div key={title}><span className={s.stepMark} aria-hidden="true"/><div><h3>{title}</h3><p>{text}</p></div></div>)}</div></aside>
   </section>;
 }
 
