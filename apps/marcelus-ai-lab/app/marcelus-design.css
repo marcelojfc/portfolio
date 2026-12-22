@@ -37,3 +37,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;-w
 @media(hover:hover){.service-card[data-service]:hover{border-color:#7aa4ef;box-shadow:inset 0 3px 0 #174bd5,0 18px 34px -23px #174bd570;transform:translateY(-4px)}.service-card[data-service]:hover>span{background:#cce1ff;border-color:#7fa6e9;box-shadow:0 5px 15px #174bd512}.service-card[data-service]:hover>span>svg{transform:translate(3px,-2px)}.service-card[data-service]:hover .service-symbol{background:#fff;transform:rotate(-4deg)}}
 @media(max-width:650px){.service-card[data-service]{padding:27px}.service-card[data-service]>span{width:100%;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.service-card[data-service]:hover,.service-card[data-service]:active,.service-card[data-service]:hover .service-symbol,.service-card[data-service]:hover>span>svg{transform:none}}
+
+/* Portfolio 2027: readable contact strip and 44 px tap targets in the footer. */
+.marcelus-contact-strip{font-size:13px}.marcelus-contact-strip a{font-size:13px;min-height:32px}.marcelus-contact-strip a strong{font-size:14px}
+.footer-links a,.footer-explore a,.site-footer nav[aria-label="Legal"] a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer nav[aria-label="Legal"]{row-gap:0}
+/* Portfolio 2027: header text no smaller than 13 px. */
+.main-nav a{font-size:14px}.brand-detail,.brand-detail{font-size:11px}
+@media(max-width:1180px){.main-nav{gap:14px}.main-nav a{font-size:13px}}
+@media(max-width:1000px){.main-nav.is-open a{font-size:16px}}
+/* Portfolio 2027: footer, contact strip and small labels at 13 px minimum. */
+.site-footer,.footer-inner,.footer-inner span,.footer-links a,.footer-explore a,.site-footer nav[aria-label="Legal"] a,.manzo-ecosystem-signature span,.manzo-ecosystem-signature strong{font-size:13px}
+.marcelus-contact-strip a span{font-size:13px}
+.eyebrow,.small-note{font-size:13px}
